@@ -1,0 +1,10 @@
+CREATE DATABASE resume_db;
+
+USE resume_db;
+
+CREATE TABLE resume_result (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    score INT,
+    matched_skills VARCHAR(255),
+    missing_skills VARCHAR(255)
+);
